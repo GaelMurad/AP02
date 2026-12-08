@@ -1,6 +1,6 @@
 # Construtor de Slides — Lista Duplamente Encadeada em C + Interface Web em Python
 
-- **Aluno(a):** Gael Ceregatti Murad
+- **Aluno:** Gael Ceregatti Murad
 - **Estrutura de dados:** Lista duplamente encadeada (implementada em C com `malloc`/`free` e ponteiros)
 - **Aplicação prática:** Construtor de apresentação de slides (estilo PowerPoint)
 - **Modalidade de demonstração:** Modalidade 2 (Web com CPython/`ctypes`) — a Modalidade 1 (terminal) também funciona
